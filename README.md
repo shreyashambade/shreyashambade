@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:0f172a,50:1d4ed8,100:7c3aed&text=SHREYASH%20AMBADA&fontColor=ffffff&fontSize=46&fontAlignY=45&desc=DATA%20ANALYST%20%7C%20TURNING%20DATA%20INTO%20DECISIONS&descSize=16&descAlignY=72&animation=fadeIn" alt="Shreyash Ambade — Data Analyst" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:0f172a,50:1d4ed8,100:7c3aed&text=SHREYASH%20AMBADE&fontColor=ffffff&fontSize=46&fontAlignY=45&desc=DATA%20ANALYST%20%7C%20TURNING%20DATA%20INTO%20DECISIONS&descSize=16&descAlignY=72&animation=fadeIn" alt="Shreyash Ambade — Data Analyst" />
 
 <a href="#featured-work"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=850&color=38BDF8&center=true&vCenter=true&width=720&lines=SQL+%C2%B7+Python+%C2%B7+Power+BI;Financial+and+customer+analytics;From+raw+data+to+clear+decisions" alt="SQL, Python, Power BI — financial and customer analytics" /></a>
 
