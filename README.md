@@ -10,7 +10,6 @@
 
 </div>
 
-## The short version
 
 I’m a **Data Analyst in Nagpur, India**, building end-to-end analytics projects—from SQL and Python analysis to dashboards, experimentation, and machine-learning workflows. I care about the question behind the data and making the answer useful to a business.
 
